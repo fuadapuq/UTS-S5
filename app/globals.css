@@ -1,0 +1,28 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@theme inline {
+  --font-sans: 'System';
+  --color-primary: #84cc16;
+  --color-primary-dark: #65a30d;
+  --color-accent: #a3e635;
+  --color-background: #0f172a;
+  --color-background-secondary: #1e293b;
+  --color-background-tertiary: #334155;
+  --color-foreground: #f1f5f9;
+  --color-foreground-secondary: #cbd5e1;
+  --color-foreground-tertiary: #94a3b8;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --radius: 0.5rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+}

@@ -1,0 +1,67 @@
+export const educationData = [
+  {
+    id: "1",
+    institution: "Institut Teknologi dan Kesehatan Mahardika Cirebon",
+    degree: "Bachelor of Science",
+    field: "Information Technology",
+    year: "2020 - 2024",
+    gpa: "3.8",
+    description: "Focused on software development, web technologies, and mobile applications",
+  },
+  {
+    id: "2",
+    institution: "State Senior High School",
+    degree: "High School Diploma",
+    field: "Science",
+    year: "2017 - 2020",
+    description: "Strong foundation in mathematics, physics, and computer science",
+  },
+]
+
+export const certificatesData = [
+  {
+    id: "1",
+    name: "React Advanced Patterns",
+    issuer: "Udemy",
+    date: "2024",
+    credentialId: "UC-123456",
+    credentialUrl: "https://udemy.com/certificate/UC-123456",
+    skills: ["React", "Hooks", "Performance"],
+  },
+  {
+    id: "2",
+    name: "TypeScript Mastery",
+    issuer: "Coursera",
+    date: "2023",
+    credentialId: "COURSERA-789",
+    credentialUrl: "https://coursera.org/certificate/COURSERA-789",
+    skills: ["TypeScript", "OOP", "Generics"],
+  },
+  {
+    id: "3",
+    name: "Full Stack Web Development",
+    issuer: "freeCodeCamp",
+    date: "2023",
+    credentialId: "FCC-456",
+    credentialUrl: "https://freecodecamp.org/certificate/FCC-456",
+    skills: ["Frontend", "Backend", "Databases"],
+  },
+  {
+    id: "4",
+    name: "React Native Development",
+    issuer: "Udemy",
+    date: "2023",
+    credentialId: "UC-654321",
+    credentialUrl: "https://udemy.com/certificate/UC-654321",
+    skills: ["React Native", "Mobile", "Expo"],
+  },
+  {
+    id: "5",
+    name: "AWS Solutions Architect",
+    issuer: "AWS",
+    date: "2022",
+    credentialId: "AWS-12345",
+    credentialUrl: "https://aws.amazon.com/certificate/AWS-12345",
+    skills: ["AWS", "Cloud", "Architecture"],
+  },
+]
